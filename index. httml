@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zidane | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --bg:#FFE44D;
+    --white:#fff;
+    --black:#111;
+    --blue:#5BC0FF;
+    --pink:#FF6B9A;
+    --green:#81F495;
+    --orange:#FFB347;
+}
+
+body{
+    font-family:"Space Grotesk",sans-serif;
+    background:var(--bg);
+    color:var(--black);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:999;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:white;
+    border-bottom:4px solid black;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:800;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-weight:700;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.hero{
+    min-height:90vh;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    align-items:center;
+    gap:60px;
+}
+
+.hero h1{
+    font-size:clamp(3rem,8vw,6rem);
+    line-height:1;
+    font-weight:800;
+}
+
+.hero p{
+    margin:25px 0;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    color:black;
+    background:var(--pink);
+    padding:15px 28px;
+    border:4px solid black;
+    font-weight:800;
+    box-shadow:8px 8px 0 black;
+    transition:.15s;
+}
+
+.btn:hover{
+    transform:translate(8px,8px);
+    box-shadow:none;
+}
+
+.avatar{
+    width:320px;
+    aspect-ratio:1;
+    margin:auto;
+    border:5px solid black;
+    background:var(--blue);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:120px;
+    font-weight:800;
+    box-shadow:14px 14px 0 black;
+}
+
+.title{
+    font-size:2.8rem;
+    margin-bottom:35px;
+    font-weight:800;
+}
+
+.box{
+    background:white;
+    border:4px solid black;
+    padding:30px;
+    box-shadow:10px 10px 0 black;
+    line-height:1.8;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+}
+
+.card{
+    border:4px solid black;
+    padding:25px;
+    box-shadow:10px 10px 0 black;
+    transition:.2s;
+    cursor:pointer;
+}
+
+.skill{
+    background:var(--green);
+}
+
+.project{
+    background:var(--orange);
+}
+
+.card:hover{
+    transform:rotate(-2deg) translate(-5px,-5px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.contact{
+    background:var(--blue);
+}
+
+footer{
+    padding:25px;
+    text-align:center;
+    background:white;
+    border-top:4px solid black;
+    font-weight:700;
+}
+
+.bounce{
+    animation:bounce .35s;
+}
+
+@keyframes bounce{
+    0%{transform:scale(.9);}
+    50%{transform:scale(1.08);}
+    100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    text-align:center;
+}
+
+.avatar{
+    width:240px;
+    font-size:90px;
+}
+
+.btn{
+    margin:auto;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">ZIDANE</div>
+
+<ul>
+<li><a href="#about">Tentang</a></li>
+<li><a href="#skills">Skill</a></li>
+<li><a href="#projects">Proyek</a></li>
+<li><a href="#contact">Kontak</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Halo!<br>Saya <span style="background:#5BC0FF;border:4px solid black;padding:0 10px;">Zidane</span></h1>
+
+<p>
+Saya adalah seorang yang tertarik pada dunia web development,
+UI Design, dan teknologi modern. Saya senang membangun website
+yang cepat, responsif, dan memiliki tampilan yang unik.
+</p>
+
+<a href="#projects" class="btn" id="heroBtn">Lihat Portofolio</a>
+
+</div>
+
+<div class="avatar">
+Z
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">Tentang Saya</h2>
+
+<div class="box">
+
+Saya selalu tertarik mempelajari teknologi baru dan mengembangkan
+kemampuan dalam membuat website modern menggunakan HTML, CSS,
+dan JavaScript. Saya percaya bahwa desain yang berani dan kode
+yang rapi dapat menciptakan pengalaman pengguna yang lebih baik.
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skill & Keahlian</h2>
+
+<div class="grid">
+
+<div class="card skill">
+<h3>HTML5</h3>
+<p>Membuat struktur website yang semantik dan modern.</p>
+</div>
+
+<div class="card skill">
+<h3>CSS3</h3>
+<p>Responsive layout, Flexbox, Grid, dan animasi.</p>
+</div>
+
+<div class="card skill">
+<h3>JavaScript</h3>
+<p>Membuat website lebih interaktif dan dinamis.</p>
+</div>
+
+<div class="card skill">
+<h3>UI Design</h3>
+<p>Merancang tampilan website yang menarik dan mudah digunakan.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Proyek</h2>
+
+<div class="grid">
+
+<div class="card project">
+<h3>Portfolio Website</h3>
+<p>Website pribadi dengan desain Neo-Brutalism.</p>
+</div>
+
+<div class="card project">
+<h3>Landing Page</h3>
+<p>Landing page responsif untuk bisnis maupun personal.</p>
+</div>
+
+<div class="card project">
+<h3>To Do App</h3>
+<p>Aplikasi pencatat tugas menggunakan JavaScript.</p>
+</div>
+
+<div class="card project">
+<h3>Dashboard UI</h3>
+<p>Desain dashboard sederhana dan modern.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Kontak</h2>
+
+<div class="box contact">
+
+<p><strong>Email:</strong> zidane@email.com</p><br>
+
+<p><strong>Instagram:</strong> @zidane</p><br>
+
+<p><strong>GitHub:</strong> github.com/zidane</p><br>
+
+<p><strong>WhatsApp:</strong> +62 812-3456-7890</p><br>
+
+<a href="#" class="btn">Hubungi Saya</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Zidane • Built with HTML, CSS & JavaScript
+
+</footer>
+
+<script>
+
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+card.addEventListener("mouseenter",()=>{
+
+card.style.background="#FFE44D";
+
+});
+
+card.addEventListener("mouseleave",()=>{
+
+if(card.classList.contains("skill")){
+card.style.background="#81F495";
+}else{
+card.style.background="#FFB347";
+}
+
+});
+
+card.addEventListener("click",()=>{
+
+card.classList.remove("bounce");
+
+void card.offsetWidth;
+
+card.classList.add("bounce");
+
+});
+
+});
+
+const heroBtn=document.getElementById("heroBtn");
+
+heroBtn.addEventListener("click",()=>{
+
+heroBtn.textContent="🚀 Membuka Portofolio...";
+
+setTimeout(()=>{
+
+heroBtn.textContent="Lihat Portofolio";
+
+},1800);
+
+});
+
+</script>
+
+</body>
+</html>
